@@ -1,0 +1,86 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv/
+
+# Local env files (may contain secrets)
+.env
+.env.local
+.env.*.local
+*.env
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs and runtime files
+*.log
+logs/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary/editor files
+*.swp
+*~
+
+# Secrets/keys
+secrets.json
+*.pem
+*.key
+
+# Database
+*.sqlite3
+*.db
+
+# Data directories generated at runtime (example: chroma local persistence)
+**/chroma_data/
+
+# Docker ignore (do NOT ignore your Dockerfile itself; this is only for env/build artifacts)
+docker-compose.override.yml
+
+# Optional: ignore machine-specific or IDE-specific files
+*.log
+
+# Archive files
+*.tar
+*.zip
+
+# End of .gitignore
+
