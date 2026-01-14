@@ -13,7 +13,3 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(na
 logger = logging.getLogger(__name__)
 
 app = FastAPI()
-
-@app.get("/hello")
-async def hello():
-    return {"message": "Hello, World!"}

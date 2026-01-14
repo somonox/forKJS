@@ -25,7 +25,7 @@ RUN pip install --upgrade pip setuptools wheel \
          pip install fastapi "uvicorn[standard]" requests; \
        fi
 
-# Create a non-root user and make /app owned by that user
+# Create a non-root users and make /app owned by that users
 RUN useradd --create-home appuser || true
 
 # Copy app source and set ownership
